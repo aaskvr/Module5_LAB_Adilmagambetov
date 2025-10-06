@@ -7,7 +7,6 @@ using System.Threading.Tasks;
 
 namespace DesignPatternsDemo
 {
-    // ================== SINGLETON ==================
     public enum LogLevel { INFO, WARNING, ERROR }
 
     public class Logger
@@ -49,7 +48,6 @@ namespace DesignPatternsDemo
         }
     }
 
-    // ================== BUILDER ==================
     public class Computer
     {
         public string CPU { get; set; }
@@ -118,7 +116,6 @@ namespace DesignPatternsDemo
         public Computer GetComputer() => _builder.GetComputer();
     }
 
-    // ================== PROTOTYPE ==================
     public interface IPrototype<T>
     {
         T Clone();
@@ -187,7 +184,6 @@ namespace DesignPatternsDemo
         public Document CreateDocument(Document prototype) => prototype.Clone();
     }
 
-    // ================== MAIN ==================
     class Program
     {
         static void Main(string[] args)
